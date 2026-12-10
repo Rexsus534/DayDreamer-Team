@@ -1,1 +1,79 @@
-
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07152e">
+<meta name="description" content="DayDreamer Team — Hayallerin Buluştuğu Yer. 171 kişilik Instagram topluluğumuza katıl.">
+<title>DayDreamer Team | Hayallerin Buluştuğu Yer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#061329;--bg2:#0a1c3a;--blue:#5ba8ff;--ice:#dcecff;--muted:#9aacc8;--line:rgba(180,210,255,.14);--white:#f7faff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;background:radial-gradient(ellipse at 50% -15%,#173c70 0%,transparent 48%),linear-gradient(180deg,#07152e,#040d1e 78%)}
+#stars{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#d9eaff;opacity:.5;box-shadow:0 0 8px #8fc6ff;animation:twinkle 3.5s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.15;transform:scale(.7)}to{opacity:.9;transform:scale(1.35)}}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:3}
+.brand{display:flex;align-items:center;gap:12px;font:800 16px Manrope,sans-serif;letter-spacing:.08em}.brand-mark{width:38px;height:38px;border:1px solid #6caeff;border-radius:13px;display:grid;place-items:center;color:#b8d9ff;background:linear-gradient(145deg,rgba(91,168,255,.2),rgba(91,168,255,.03));box-shadow:0 0 24px #3c8cff26;font:800 14px Manrope}
+.navlinks{display:flex;gap:30px;color:#bdcce1;font-size:13px}.navlinks a:hover{color:white}.nav-cta,.primary{background:linear-gradient(135deg,#dcecff,#8ebeff);color:#07152e;font-weight:800;border-radius:999px;padding:12px 19px;box-shadow:0 8px 30px #559eff26;transition:.2s}.nav-cta:hover,.primary:hover{transform:translateY(-2px);box-shadow:0 12px 34px #559eff45}
+.hero{min-height:650px;display:grid;place-items:center;text-align:center;padding:100px 0 90px;position:relative}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);background:#a8ceff0b;padding:9px 15px;border-radius:99px;color:#c5dcfa;font-size:11px;letter-spacing:.16em;text-transform:uppercase}.pulse{width:7px;height:7px;background:#7dbaff;border-radius:50%;box-shadow:0 0 12px #7dbaff}
+h1,h2,h3{font-family:Manrope,sans-serif}.hero h1{font-size:clamp(43px,7vw,82px);line-height:1.05;letter-spacing:-.065em;margin:27px 0 18px;font-weight:800}.hero h1 span{display:block;background:linear-gradient(100deg,#fff 15%,#a9d1ff 65%,#6caeff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:17px;line-height:1.8;max-width:560px;margin:0 auto 32px}.hero-actions{display:flex;justify-content:center;gap:13px;flex-wrap:wrap}.secondary{border:1px solid #9dc8ff4a;border-radius:99px;padding:12px 19px;color:#e0edff;font-weight:700;background:#a8ceff08}.secondary:hover{background:#a8ceff15}.hero-note{margin-top:55px;color:#6f85a6;font-size:11px;letter-spacing:.13em;text-transform:uppercase}
+.section{padding:80px 0}.section-head{text-align:center;margin-bottom:38px}.kicker{color:#7ebaff;font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}.section h2{font-size:clamp(30px,4vw,43px);letter-spacing:-.045em;margin:12px 0}.section-head p{color:var(--muted);line-height:1.7;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:-28px;position:relative}.stat{border:1px solid var(--line);background:linear-gradient(145deg,#11284a99,#091a33bb);border-radius:20px;padding:25px;text-align:center;backdrop-filter:blur(12px)}.stat strong{display:block;font:800 32px Manrope;color:#e4f1ff}.stat span{color:var(--muted);font-size:12px}
+.about-card{max-width:780px;margin:auto;border:1px solid var(--line);border-radius:24px;padding:35px;background:linear-gradient(135deg,#10284a99,#09172d99);text-align:center}.about-card p{color:#b4c5dc;line-height:1.9;margin:0}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.person{border:1px solid var(--line);background:linear-gradient(145deg,#102443c9,#09172dce);border-radius:21px;padding:24px 18px;text-align:center;transition:.25s}.person:hover{transform:translateY(-5px);border-color:#7bbaff66;box-shadow:0 16px 40px #0003}.avatar{width:76px;height:76px;border-radius:50%;object-fit:cover;border:2px solid #8fc4ff80;padding:3px;background:#142b4c;margin:0 auto 15px;display:block}.person h3{font-size:16px;margin:0 0 6px;overflow-wrap:anywhere}.role{font-size:11px;color:#8fc2ff;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}.profile-link{display:inline-block;border:1px solid #8dbfff4a;border-radius:99px;padding:8px 14px;font-size:12px;color:#d8e9ff}.profile-link:hover{background:#8dbfff18}
+.join{padding:50px 35px;text-align:center;border-radius:28px;border:1px solid #8bbcff3a;background:radial-gradient(ellipse at 50% 0%,#27558b77,transparent 65%),linear-gradient(135deg,#10284a,#09172e)}.join h2{font-size:clamp(30px,4vw,42px);margin:0 0 12px}.join p{color:#afc1da;margin:0 auto 25px;line-height:1.7;max-width:500px}
+footer{border-top:1px solid var(--line);padding:27px 0;color:#7489a8;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.navlinks{display:none}.hero{min-height:590px;padding:80px 0}.stats{grid-template-columns:1fr;gap:10px;margin-top:0}.stat{padding:18px}.team-grid{grid-template-columns:1fr 1fr}.section{padding:65px 0}.about-card{padding:25px 20px}}
+@media(max-width:460px){.wrap{width:min(100% - 30px,1120px)}.team-grid{grid-template-columns:1fr}.hero h1{font-size:47px}.brand{font-size:13px}.nav-cta{padding:10px 14px;font-size:12px}}
+</style>
+</head>
+<body>
+<div id="stars" aria-hidden="true"></div>
+<div class="wrap">
+<nav>
+<a class="brand" href="#"><span class="brand-mark">DD</span><span>DAYDREAMER TEAM</span></a>
+<div class="navlinks"><a href="#hakkimizda">Hakkımızda</a><a href="#yonetim">Yönetim</a><a href="#katil">Topluluğa Katıl</a></div>
+<a class="nav-cta" href="https://ig.me/j/BnA-0LXIkL1kJLoZ/" target="_blank" rel="noopener">Bize Katıl ↗</a>
+</nav>
+<main>
+<section class="hero">
+<div>
+<div class="eyebrow"><i class="pulse"></i> 171 kişilik topluluk</div>
+<h1>Hayallerin <span>Buluştuğu Yer</span></h1>
+<p>DayDreamer Team'e hoş geldin. Yeni insanlarla tanış, sohbet et ve birlikte güzel anılar biriktir.</p>
+<div class="hero-actions"><a class="primary" href="https://ig.me/j/BnA-0LXIkL1kJLoZ/" target="_blank" rel="noopener">Topluluğa Katıl ↗</a><a class="secondary" href="#yonetim">Yönetimi Tanı</a></div>
+<div class="hero-note">DAYDREAMER TEAM · SINIRLARIN ÖTESİNDE BİR TOPLULUK</div>
+</div>
+</section>
+<section class="stats" aria-label="Topluluk bilgileri">
+<div class="stat"><strong>171</strong><span>Topluluk üyesi</span></div>
+<div class="stat"><strong>1</strong><span>Ortak topluluk</span></div>
+<div class="stat"><strong>∞</strong><span>Paylaşılacak anı</span></div>
+</section>
+<section class="section" id="hakkimizda">
+<div class="section-head"><div class="kicker">Biz kimiz?</div><h2>Birlikte daha güzel.</h2><p>DayDreamer Team hakkında</p></div>
+<div class="about-card"><p>DayDreamer Team, insanları ortak bir sohbet ortamında buluşturan bir Instagram topluluğudur. Burada yeni insanlarla tanışabilir, fikirlerini paylaşabilir ve topluluğun bir parçası olabilirsin. Aramıza katıl, bu hikâyenin bir parçası ol.</p></div>
+</section>
+<section class="section" id="yonetim">
+<div class="section-head"><div class="kicker">Ekibimiz</div><h2>Yönetim kadrosu</h2><p>DayDreamer Team'i birlikte büyüten ekip.</p></div>
+<div class="team-grid">
+<article class="person"><img class="avatar" src="https://unavatar.io/instagram/adiyaman_cigkoftesi002" alt="Üst yönetim başkanı profil fotoğrafı" onerror="this.style.display='none'"><h3>adiyaman_cigkoftesi002</h3><div class="role">Üst Yönetim Başkanı</div><a class="profile-link" href="https://www.instagram.com/adiyaman_cigkoftesi002?gwpx=MTQ5ZmRwM2t2eGRrbg==" target="_blank" rel="noopener">Instagram profili ↗</a></article>
+<article class="person"><img class="avatar" src="https://unavatar.io/instagram/holymolyegemen" alt="Admin profil fotoğrafı" onerror="this.style.display='none'"><h3>holymolyegemen</h3><div class="role">Admin</div><a class="profile-link" href="https://www.instagram.com/holymolyegemen?evlk=MWN0YzU3MWNyeThs" target="_blank" rel="noopener">Instagram profili ↗</a></article>
+<article class="person"><img class="avatar" src="https://unavatar.io/instagram/zeron.x.0" alt="Admin profil fotoğrafı" onerror="this.style.display='none'"><h3>zeron.x.0</h3><div class="role">Admin</div><a class="profile-link" href="https://www.instagram.com/zeron.x.0?dmpr=MWcxeHkzYW43MnlocA==" target="_blank" rel="noopener">Instagram profili ↗</a></article>
+<article class="person"><img class="avatar" src="https://unavatar.io/instagram/monkeydluffy.ali" alt="Kurucu yardımcısı profil fotoğrafı" onerror="this.style.display='none'"><h3>monkeydluffy.ali</h3><div class="role">Kurucu Yardımcısı</div><a class="profile-link" href="https://www.instagram.com/monkeydluffy.ali?cnvx=MWg3bWhwMW1yeDNqdA==" target="_blank" rel="noopener">Instagram profili ↗</a></article>
+<article class="person"><img class="avatar" src="https://unavatar.io/instagram/19batuhann12" alt="Kurucu profil fotoğrafı" onerror="this.style.display='none'"><h3>19batuhann12</h3><div class="role">Kurucu</div><a class="profile-link" href="https://www.instagram.com/19batuhann12?lqvp=MXhnbnphMnB1d3diMQ==" target="_blank" rel="noopener">Instagram profili ↗</a></article>
+</div>
+</section>
+<section class="section" id="katil"><div class="join"><div class="kicker">Aramıza katıl</div><h2>Sen de DayDreamer ol.</h2><p>171 kişilik topluluğumuzda yerini al. Yeni sohbetler ve güzel anılar seni bekliyor.</p><a class="primary" href="https://ig.me/j/BnA-0LXIkL1kJLoZ/" target="_blank" rel="noopener">Instagram Grubuna Katıl ↗</a></div></section>
+</main>
+<footer><div class="footer-inner"><span>© <span id="year"></span> DayDreamer Team</span><span>Hayallerin Buluştuğu Yer.</span></div></footer>
+</div>
+<script>
+(()=>{const root=document.getElementById('stars');for(let i=0;i<105;i++){const s=document.createElement('i');s.className='star';s.style.left=(Math.random()*100)+'%';s.style.top=(Math.random()*100)+'%';s.style.animationDelay=(Math.random()*4)+'s';s.style.animationDuration=(2.5+Math.random()*4)+'s';if(Math.random()>.82){s.style.width='3px';s.style.height='3px'}root.appendChild(s)}document.getElementById('year').textContent=new Date().getFullYear()})();
+</script>
+</body>
+</html>
